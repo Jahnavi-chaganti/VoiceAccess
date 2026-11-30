@@ -1,0 +1,6 @@
+{
+  "name": "VoiceAccess",
+  "description": "AI-powered voice-first accessibility platform for visually impaired and blind users, featuring spoken navigation, camera scene recognition, multilingual OCR document reading, grounded search, and emergency assistance.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
